@@ -1,0 +1,333 @@
+{
+  "generated_at": "2026-05-27T02:18:16.584874+00:00",
+  "base_url": "http://127.0.0.1:9900",
+  "repeat": 5,
+  "summary": {
+    "health": {
+      "count": 5,
+      "success": 5,
+      "failed": 0,
+      "p50_ms": 13.62,
+      "p95_ms": 16.1,
+      "max_ms": 16.1,
+      "failures": []
+    },
+    "system_health": {
+      "count": 5,
+      "success": 5,
+      "failed": 0,
+      "p50_ms": 8284.07,
+      "p95_ms": 8696.24,
+      "max_ms": 8696.24,
+      "failures": []
+    },
+    "tasks_page": {
+      "count": 5,
+      "success": 5,
+      "failed": 0,
+      "p50_ms": 37.46,
+      "p95_ms": 48.0,
+      "max_ms": 48.0,
+      "failures": []
+    },
+    "incidents_page": {
+      "count": 5,
+      "success": 5,
+      "failed": 0,
+      "p50_ms": 36.31,
+      "p95_ms": 50.67,
+      "max_ms": 50.67,
+      "failures": []
+    },
+    "audit_logs_page": {
+      "count": 5,
+      "success": 5,
+      "failed": 0,
+      "p50_ms": 32.44,
+      "p95_ms": 36.54,
+      "max_ms": 36.54,
+      "failures": []
+    },
+    "tool_call_logs_page": {
+      "count": 5,
+      "success": 5,
+      "failed": 0,
+      "p50_ms": 30.63,
+      "p95_ms": 36.54,
+      "max_ms": 36.54,
+      "failures": []
+    }
+  },
+  "samples": [
+    {
+      "name": "health",
+      "method": "GET",
+      "path": "/health",
+      "status_code": 200,
+      "duration_ms": 16.1,
+      "ok": true,
+      "error": null
+    },
+    {
+      "name": "health",
+      "method": "GET",
+      "path": "/health",
+      "status_code": 200,
+      "duration_ms": 2.61,
+      "ok": true,
+      "error": null
+    },
+    {
+      "name": "health",
+      "method": "GET",
+      "path": "/health",
+      "status_code": 200,
+      "duration_ms": 13.69,
+      "ok": true,
+      "error": null
+    },
+    {
+      "name": "health",
+      "method": "GET",
+      "path": "/health",
+      "status_code": 200,
+      "duration_ms": 13.62,
+      "ok": true,
+      "error": null
+    },
+    {
+      "name": "health",
+      "method": "GET",
+      "path": "/health",
+      "status_code": 200,
+      "duration_ms": 3.49,
+      "ok": true,
+      "error": null
+    },
+    {
+      "name": "system_health",
+      "method": "GET",
+      "path": "/api/system/health",
+      "status_code": 200,
+      "duration_ms": 7473.73,
+      "ok": true,
+      "error": null
+    },
+    {
+      "name": "system_health",
+      "method": "GET",
+      "path": "/api/system/health",
+      "status_code": 200,
+      "duration_ms": 8625.05,
+      "ok": true,
+      "error": null
+    },
+    {
+      "name": "system_health",
+      "method": "GET",
+      "path": "/api/system/health",
+      "status_code": 200,
+      "duration_ms": 8696.24,
+      "ok": true,
+      "error": null
+    },
+    {
+      "name": "system_health",
+      "method": "GET",
+      "path": "/api/system/health",
+      "status_code": 200,
+      "duration_ms": 8284.07,
+      "ok": true,
+      "error": null
+    },
+    {
+      "name": "system_health",
+      "method": "GET",
+      "path": "/api/system/health",
+      "status_code": 200,
+      "duration_ms": 8231.31,
+      "ok": true,
+      "error": null
+    },
+    {
+      "name": "tasks_page",
+      "method": "GET",
+      "path": "/api/tasks?paged=true&page=1&page_size=20",
+      "status_code": 200,
+      "duration_ms": 48.0,
+      "ok": true,
+      "error": null
+    },
+    {
+      "name": "tasks_page",
+      "method": "GET",
+      "path": "/api/tasks?paged=true&page=1&page_size=20",
+      "status_code": 200,
+      "duration_ms": 38.81,
+      "ok": true,
+      "error": null
+    },
+    {
+      "name": "tasks_page",
+      "method": "GET",
+      "path": "/api/tasks?paged=true&page=1&page_size=20",
+      "status_code": 200,
+      "duration_ms": 26.78,
+      "ok": true,
+      "error": null
+    },
+    {
+      "name": "tasks_page",
+      "method": "GET",
+      "path": "/api/tasks?paged=true&page=1&page_size=20",
+      "status_code": 200,
+      "duration_ms": 37.46,
+      "ok": true,
+      "error": null
+    },
+    {
+      "name": "tasks_page",
+      "method": "GET",
+      "path": "/api/tasks?paged=true&page=1&page_size=20",
+      "status_code": 200,
+      "duration_ms": 36.75,
+      "ok": true,
+      "error": null
+    },
+    {
+      "name": "incidents_page",
+      "method": "GET",
+      "path": "/api/incidents?paged=true&page=1&page_size=20",
+      "status_code": 200,
+      "duration_ms": 50.67,
+      "ok": true,
+      "error": null
+    },
+    {
+      "name": "incidents_page",
+      "method": "GET",
+      "path": "/api/incidents?paged=true&page=1&page_size=20",
+      "status_code": 200,
+      "duration_ms": 36.31,
+      "ok": true,
+      "error": null
+    },
+    {
+      "name": "incidents_page",
+      "method": "GET",
+      "path": "/api/incidents?paged=true&page=1&page_size=20",
+      "status_code": 200,
+      "duration_ms": 37.03,
+      "ok": true,
+      "error": null
+    },
+    {
+      "name": "incidents_page",
+      "method": "GET",
+      "path": "/api/incidents?paged=true&page=1&page_size=20",
+      "status_code": 200,
+      "duration_ms": 25.52,
+      "ok": true,
+      "error": null
+    },
+    {
+      "name": "incidents_page",
+      "method": "GET",
+      "path": "/api/incidents?paged=true&page=1&page_size=20",
+      "status_code": 200,
+      "duration_ms": 24.42,
+      "ok": true,
+      "error": null
+    },
+    {
+      "name": "audit_logs_page",
+      "method": "GET",
+      "path": "/api/system/audit-logs?paged=true&page=1&page_size=20",
+      "status_code": 200,
+      "duration_ms": 36.54,
+      "ok": true,
+      "error": null
+    },
+    {
+      "name": "audit_logs_page",
+      "method": "GET",
+      "path": "/api/system/audit-logs?paged=true&page=1&page_size=20",
+      "status_code": 200,
+      "duration_ms": 32.44,
+      "ok": true,
+      "error": null
+    },
+    {
+      "name": "audit_logs_page",
+      "method": "GET",
+      "path": "/api/system/audit-logs?paged=true&page=1&page_size=20",
+      "status_code": 200,
+      "duration_ms": 31.79,
+      "ok": true,
+      "error": null
+    },
+    {
+      "name": "audit_logs_page",
+      "method": "GET",
+      "path": "/api/system/audit-logs?paged=true&page=1&page_size=20",
+      "status_code": 200,
+      "duration_ms": 30.82,
+      "ok": true,
+      "error": null
+    },
+    {
+      "name": "audit_logs_page",
+      "method": "GET",
+      "path": "/api/system/audit-logs?paged=true&page=1&page_size=20",
+      "status_code": 200,
+      "duration_ms": 32.46,
+      "ok": true,
+      "error": null
+    },
+    {
+      "name": "tool_call_logs_page",
+      "method": "GET",
+      "path": "/api/mcp/tool-call-logs?paged=true&page=1&page_size=20",
+      "status_code": 200,
+      "duration_ms": 36.54,
+      "ok": true,
+      "error": null
+    },
+    {
+      "name": "tool_call_logs_page",
+      "method": "GET",
+      "path": "/api/mcp/tool-call-logs?paged=true&page=1&page_size=20",
+      "status_code": 200,
+      "duration_ms": 31.88,
+      "ok": true,
+      "error": null
+    },
+    {
+      "name": "tool_call_logs_page",
+      "method": "GET",
+      "path": "/api/mcp/tool-call-logs?paged=true&page=1&page_size=20",
+      "status_code": 200,
+      "duration_ms": 19.9,
+      "ok": true,
+      "error": null
+    },
+    {
+      "name": "tool_call_logs_page",
+      "method": "GET",
+      "path": "/api/mcp/tool-call-logs?paged=true&page=1&page_size=20",
+      "status_code": 200,
+      "duration_ms": 30.63,
+      "ok": true,
+      "error": null
+    },
+    {
+      "name": "tool_call_logs_page",
+      "method": "GET",
+      "path": "/api/mcp/tool-call-logs?paged=true&page=1&page_size=20",
+      "status_code": 200,
+      "duration_ms": 20.48,
+      "ok": true,
+      "error": null
+    }
+  ]
+}
